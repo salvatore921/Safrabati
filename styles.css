@@ -1,0 +1,284 @@
+:root {
+  --navy: #17324d;
+  --orange: #e48a31;
+  --orange-dark: #c96f1d;
+  --cream: #f6f3ee;
+  --paper: #ffffff;
+  --text: #263544;
+  --muted: #687786;
+  --border: #dde3e7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+}
+
+.site-header {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(24px, 6vw, 92px);
+  background: var(--paper);
+  border-bottom: 1px solid rgba(23, 50, 77, 0.08);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--navy);
+  text-decoration: none;
+  line-height: 1.05;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: white;
+  font-family: Georgia, serif;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.brand strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 21px;
+}
+
+.brand small {
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.5vw, 38px);
+}
+
+nav a {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav a:hover, nav .nav-active { color: var(--orange-dark); }
+
+.hero {
+  min-height: 330px;
+  display: flex;
+  align-items: center;
+  padding: 54px clamp(24px, 8vw, 120px);
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(23, 50, 77, 0.94) 0%, rgba(23, 50, 77, 0.78) 50%, rgba(23, 50, 77, 0.25) 100%),
+    url("https://www.safrabati.be/images/banner_mobile.webp") center 48% / cover;
+}
+
+.hero-content { max-width: 670px; }
+
+.eyebrow, .section-label {
+  margin: 0 0 10px;
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.hero h1 {
+  margin: 0 0 18px;
+  font-family: Georgia, serif;
+  font-size: clamp(44px, 6vw, 72px);
+  line-height: 0.98;
+}
+
+.hero-content > p:last-child {
+  max-width: 620px;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.contact-layout {
+  max-width: 1240px;
+  margin: -32px auto 72px;
+  display: grid;
+  grid-template-columns: 38% 62%;
+  background: var(--paper);
+  box-shadow: 0 18px 50px rgba(23, 50, 77, 0.12);
+}
+
+.contact-info {
+  padding: 52px 48px;
+  background: var(--navy);
+  color: white;
+}
+
+.contact-info h2, .contact-form h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.15;
+}
+
+.info-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 38px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  color: white;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+}
+
+.info-item:hover { background: rgba(255, 255, 255, 0.05); }
+
+.icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--orange);
+  font-size: 17px;
+}
+
+.info-item small {
+  display: block;
+  margin-bottom: 4px;
+  color: #bdc9d4;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.info-item strong { font-size: 14px; line-height: 1.45; }
+
+.promise {
+  margin-top: 30px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--orange);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.promise strong { display: block; margin-bottom: 4px; }
+.promise span { color: #bdc9d4; font-size: 13px; }
+
+.contact-form { padding: 52px clamp(32px, 5vw, 64px); }
+.form-heading { margin-bottom: 28px; }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-grid label {
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.full-width { grid-column: 1 / -1; }
+
+input, select, textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: white;
+  color: var(--text);
+  font: inherit;
+  outline: none;
+}
+
+input, select { height: 48px; padding: 0 14px; }
+textarea { resize: vertical; min-height: 125px; padding: 12px 14px; }
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(228, 138, 49, 0.12);
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 18px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.consent input { width: 16px; height: 16px; margin: 1px 0 0; flex: 0 0 16px; }
+
+button {
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--orange);
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:hover { background: var(--orange-dark); }
+.form-status { min-height: 20px; margin: 12px 0 0; color: var(--navy); font-size: 13px; }
+
+footer {
+  padding: 28px 24px;
+  background: #10283d;
+  color: #c5d0da;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .site-header { height: auto; min-height: 76px; }
+  nav { display: none; }
+  .hero { min-height: 300px; }
+  .contact-layout {
+    width: calc(100% - 32px);
+    grid-template-columns: 1fr;
+  }
+  .contact-info, .contact-form { padding: 38px 28px; }
+}
+
+@media (max-width: 560px) {
+  .hero { min-height: 280px; padding: 42px 24px; }
+  .hero h1 { font-size: 42px; }
+  .hero-content > p:last-child { font-size: 16px; }
+  .contact-layout { margin-top: -20px; margin-bottom: 40px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .full-width { grid-column: auto; }
+  button { width: 100%; }
+}
