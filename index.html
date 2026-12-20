@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contactez Safra Bati pour vos travaux de construction, rénovation, toiture et aménagement intérieur dans le Hainaut.">
+  <title>Contact - Safra Bati</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Safra Bati, accueil">
+      <span class="brand-mark">SB</span>
+      <span>
+        <strong>Safra Bati</strong>
+        <small>Construction & rénovation</small>
+      </span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#">Accueil</a>
+      <a href="#">Nos services</a>
+      <a href="#">Réalisations</a>
+      <a class="nav-active" href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Demande de devis gratuit</p>
+        <h1>Parlons de votre projet</h1>
+        <p>Construction, rénovation ou aménagement intérieur : contactez notre équipe à Morlanwelz pour obtenir rapidement une proposition adaptée.</p>
+      </div>
+    </section>
+
+    <section class="contact-layout" aria-label="Coordonnées et formulaire">
+      <aside class="contact-info">
+        <p class="section-label">Nos coordonnées</p>
+        <h2>Safra Bati répond à toutes vos demandes</h2>
+
+        <div class="info-list">
+          <a class="info-item" href="https://maps.google.com/?q=Rue+d'Haine+23+7141+Mont-Sainte-Aldegonde" target="_blank" rel="noreferrer">
+            <span class="icon" aria-hidden="true">⌖</span>
+            <span><small>Adresse</small><strong>Rue d'Haine, 23<br>7141 Mont-Sainte-Aldegonde</strong></span>
+          </a>
+          <a class="info-item" href="tel:+32479508015">
+            <span class="icon" aria-hidden="true">☎</span>
+            <span><small>Téléphone</small><strong>0479 50 80 15</strong></span>
+          </a>
+          <a class="info-item" href="mailto:info@safrabati.be">
+            <span class="icon" aria-hidden="true">✉</span>
+            <span><small>E-mail</small><strong>info@safrabati.be</strong></span>
+          </a>
+        </div>
+
+        <div class="promise">
+          <strong>Devis gratuit</strong>
+          <span>Une réponse rapide et personnalisée</span>
+        </div>
+      </aside>
+
+      <form class="contact-form" id="contact-form">
+        <div class="form-heading">
+          <p class="section-label">Votre demande</p>
+          <h2>En quoi pouvons-nous vous aider ?</h2>
+        </div>
+
+        <div class="form-grid">
+          <label>
+            Prénom
+            <input type="text" name="firstName" autocomplete="given-name" required>
+          </label>
+          <label>
+            Nom
+            <input type="text" name="lastName" autocomplete="family-name" required>
+          </label>
+          <label>
+            Téléphone
+            <input type="tel" name="phone" autocomplete="tel" required>
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label class="full-width">
+            Type de projet
+            <select name="project" required>
+              <option value="" selected disabled>Choisissez une option</option>
+              <option>Construction neuve</option>
+              <option>Rénovation ou transformation</option>
+              <option>Gros œuvre et maçonnerie</option>
+              <option>Toiture</option>
+              <option>Isolation</option>
+              <option>Châssis</option>
+              <option>Aménagement intérieur</option>
+              <option>Pavage ou terrasse</option>
+              <option>Autre projet</option>
+            </select>
+          </label>
+          <label class="full-width">
+            Votre message
+            <textarea name="message" rows="5" placeholder="Décrivez brièvement votre projet..." required></textarea>
+          </label>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>J'accepte que mes données soient utilisées pour répondre à ma demande.</span>
+        </label>
+
+        <button type="submit">Envoyer ma demande <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Safra Bati · Morlanwelz et région du Hainaut</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
